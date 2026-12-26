@@ -17,12 +17,13 @@ I work on **computational fluid dynamics**, **adjoint-based aerodynamic design**
 - Field inversion and symbolic regression for interpretable turbulence and transition models
 - Rotorcraft aerodynamics and multidisciplinary design optimization
 
-#### 🛠️ Open-source projects
+#### 🛠️ Projects
 | Project | Description |
 |---|---|
 | [**CuDAFLOW**](https://github.com/SEUNGHYUN-JOO/CuDAFlow) | GPU RANS/LES finite-volume solver with an exact discrete adjoint for shape optimization, inverse design, and field inversion |
 | [**CuAD**](https://github.com/SEUNGHYUN-JOO/CuAD) | Source-to-source automatic differentiation for CUDA: exact tangent and adjoint GPU kernels from CUDA source |
 | [**pyhyp-rotor-overset-generator**](https://github.com/SEUNGHYUN-JOO/pyhyp-rotor-overset-generator) | Rotor overset (chimera) mesh generator built on pyHyp, with solver-agnostic PLOT3D output |
+| **ALBATROS** (Private) | Hybrid lattice-Boltzmann and RANS overset GPU solver for rotors and airfoils: hover, forward flight, and rotor noise |
 
 #### 📄 Recent papers
 - **Mechanism-Separated Closed-Form Transition Modeling via Field Inversion and Symbolic Regression** — under review, *AIAA Journal* · [arXiv:2609.24162](https://arxiv.org/abs/2609.24162)
